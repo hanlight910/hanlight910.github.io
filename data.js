@@ -41,6 +41,17 @@ window.PROFILE = {
   //   submitted는 double-blind 원칙상 제목/저자 없이 topic만 표시됨
   publications: {
     international: [
+      {
+        title: "CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation",
+        authors: ["Daewon Gwak", "Jaehyun Park", "Hanvit Lee", "Gyuwon Je", "Jinhong Jung"],
+        venue: "WSDM 2027 (Findings)", status: "accepted",
+      },
+      {
+        title: "Do All Nodes Benefit Equally from Knowledge Graphs? Adaptive Node-Aware KG Fusion for Recommendation",
+        authors: ["Jaehyun Park", "Minseo Jeon", "Daewon Gwak", "Sunuk Kim", "Hanvit Lee", "Jinhong Jung"], equal: [0, 1],
+        venue: "CIKM 2026", status: "published",
+        links: [{ label: "Paper", url: "https://doi.org/10.1145/3799682.3840942" }, { label: "Code", url: "https://github.com/ssu-dmlab/adaKg" }],
+      },
       // { title: "...", authors: ["A", "Hanvit Lee", "Jinhong Jung"], venue: "WSDM 2027 (Findings)", status: "accepted", links: [{ label: "DOI", url: "https://doi.org/..." }] },
     ],
     domestic: [
