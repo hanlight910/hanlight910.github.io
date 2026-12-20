@@ -16,7 +16,8 @@ window.PROFILE = {
     // { label: "Google Scholar", url: "TODO" },
     // { label: "LinkedIn", url: "TODO" },
   ],
-  photo: "", // 예: "assets/profile.jpg" (비우면 표시 안 함)
+  photo: "assets/profile.jpg",
+  location: "Seoul, Korea",
 
   bio: "TODO: 2~3문장 자기소개. 예) I am a graduate student at Soongsil University, advised by Prof. Jinhong Jung. My research focuses on ...",
 
