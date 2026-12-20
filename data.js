@@ -4,7 +4,6 @@
 // ============================================================
 window.PROFILE = {
   name: "Hanvit Lee",
-  nameKo: "이한빛",
   position: "Undergraduate Student at Soongsil University",
   lab: { name: "Data Mining Lab (DMLab)", url: "https://dmlab.ssu.ac.kr/" },
   advisor: { name: "Prof. Jinhong Jung", url: "" },
@@ -19,12 +18,10 @@ window.PROFILE = {
   photo: "assets/profile.jpg",
   location: "Seoul, Korea",
 
-  bio: "I'm Hanvit Lee (이한빛), an undergraduate student in the School of AI Software at Soongsil University. I work as an undergraduate researcher in the Data Mining Lab under the supervision of Prof. Jinhong Jung. My research focuses on recommender systems, especially federated and graph-based recommendation.",
+  bio: "I'm Hanvit Lee, an undergraduate student in the School of AI Software at Soongsil University. I work as an undergraduate researcher in the Data Mining Lab under the supervision of Prof. Jinhong Jung. My research focuses on recommender systems.",
 
   interests: [
     "Recommender Systems",
-    "Federated Recommendation",
-    "Graph Machine Learning",
   ],
 
   news: [

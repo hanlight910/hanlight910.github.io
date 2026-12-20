@@ -79,7 +79,7 @@
   const sidebar = `
     <aside class="sidebar">
       ${P.photo ? `<img class="avatar" src="${esc(P.photo)}" alt="${esc(P.name)}">` : ""}
-      <h1 class="name">${esc(P.name)}<span class="ko">(${esc(P.nameKo)})</span></h1>
+      <h1 class="name">${esc(P.name)}${P.nameKo ? `<span class="ko">(${esc(P.nameKo)})</span>` : ""}</h1>
       <p class="role">${txt(P.position)}</p>
       <ul class="meta">
         ${P.location ? `<li>${icon("pin")}${esc(P.location)}</li>` : ""}
@@ -92,7 +92,7 @@
   // CV 상단: 사이드바 대신 한 줄 헤더
   const cvHeader = `
     <div class="cv-head">
-      <div><h1 class="name">${esc(P.name)}<span class="ko">(${esc(P.nameKo)})</span></h1>
+      <div><h1 class="name">${esc(P.name)}${P.nameKo ? `<span class="ko">(${esc(P.nameKo)})</span>` : ""}</h1>
         <p class="role">${txt(P.position)} · ${esc(P.lab.name)}, ${esc(P.university)}</p>
         <p class="muted">${esc(P.email)}${P.links.filter((l) => okUrl(l.url) && l.label !== "CV").map((l) => ` · ${esc(l.url.replace(/^https?:\/\//, ""))}`).join("")}</p></div>
       ${P.photo ? `<img class="avatar small" src="${esc(P.photo)}" alt="">` : ""}
@@ -103,5 +103,5 @@
   document.getElementById("app").innerHTML = page === "cv"
     ? `${masthead}<main class="cv">${cvHeader}${content}</main>`
     : `${masthead}<div class="layout">${sidebar}<main class="content">${content}</main></div>${footer}`;
-  document.title = page === "cv" ? `CV — ${P.name}` : `${P.name} (${P.nameKo})`;
+  document.title = page === "cv" ? `CV — ${P.name}` : P.name;
 })();
