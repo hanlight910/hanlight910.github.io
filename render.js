@@ -55,6 +55,8 @@
     section("news", "News", P.news?.length ? `<ul class="news">${P.news.map((n) => `<li><span class="date">${esc(n.date)}</span>${esc(n.text)}</li>`).join("")}</ul>` : ""),
     section("education", "Education", entries(P.education, (e) => ({ title: esc(e.degree), date: esc(e.period),
       sub: esc(e.school) + (e.note ? `<br>${esc(e.note)}` : "") }))),
+    section("experience", "Experience", entries(P.experience, (e) => ({ title: esc(e.title), date: esc(e.period),
+      sub: esc(e.org) + (e.note ? `<br>${esc(e.note)}` : "") }))),
     section("publications", "Publications", pubBody + (hasEqual ? `<p class="muted small">* Equal contribution</p>` : "")),
     section("patents", "Patents", entries(P.patents, (p) => ({ title: esc(p.title), date: esc(p.date),
       sub: esc((p.inventors || []).join(", ")) + (p.number ? ` · ${esc(p.number)}` : "") + (p.status ? ` <span class="badge">${esc(p.status)}</span>` : "") }))),

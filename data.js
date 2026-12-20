@@ -1,12 +1,12 @@
 // ============================================================
 // 홈페이지 + CV 공통 데이터. 이 파일만 고치면 두 페이지 모두 반영됨.
-// TODO 표시된 항목은 직접 확인 후 채우기. 빈 배열 [] 섹션은 화면에 안 나옴.
+// TODO로 시작하는 값은 노란색으로 표시됨. 빈 배열 [] 섹션은 화면에 안 나옴.
 // ============================================================
 window.PROFILE = {
   name: "Hanvit Lee",
   nameKo: "이한빛",
-  position: "TODO: e.g. M.S. Student (B.S.–M.S. Integrated Program)",
-  lab: { name: "Data Mining Lab (DMLab)", url: "TODO: lab homepage URL" },
+  position: "Undergraduate Student at Soongsil University",
+  lab: { name: "Data Mining Lab (DMLab)", url: "https://dmlab.ssu.ac.kr/" },
   advisor: { name: "Prof. Jinhong Jung", url: "" },
   university: "Soongsil University, Seoul, Korea",
   email: "hanvitlee@soongsil.ac.kr",
@@ -19,11 +19,12 @@ window.PROFILE = {
   photo: "assets/profile.jpg",
   location: "Seoul, Korea",
 
-  bio: "TODO: 2~3문장 자기소개. 예) I am a graduate student at Soongsil University, advised by Prof. Jinhong Jung. My research focuses on ...",
+  bio: "I'm Hanvit Lee (이한빛), an undergraduate student in the School of AI Software at Soongsil University. I work as an undergraduate researcher in the Data Mining Lab under the supervision of Prof. Jinhong Jung. My research focuses on recommender systems, especially federated and graph-based recommendation.",
 
   interests: [
-    "TODO: e.g. Recommender Systems",
-    "TODO",
+    "Recommender Systems",
+    "Federated Recommendation",
+    "Graph Machine Learning",
   ],
 
   news: [
@@ -31,8 +32,11 @@ window.PROFILE = {
   ],
 
   education: [
-    // { period: "2026.03 – Present", degree: "M.S. in ...", school: "Soongsil University", note: "Advisor: Prof. Jinhong Jung" },
-    // { period: "20XX.03 – 20XX.02", degree: "B.S. in ...", school: "Soongsil University" },
+    { period: "Present", degree: "B.S. in AI Software", school: "Soongsil University" },
+  ],
+
+  experience: [
+    { period: "Present", title: "Undergraduate Researcher", org: "Data Mining Lab, Soongsil University", note: "Advisor: Prof. Jinhong Jung" },
   ],
 
   // 저자: 본인 이름은 자동 굵게. equal: true → 공동 1저자 표시(*)
